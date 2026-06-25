@@ -216,3 +216,77 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# Virtual Environment
+venv/
+env/
+.env/
+.venv/
+ENV/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data Files (add movies.csv to git if you want to share it; remove this line)
+# movies.csv
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+
+# Logs & temp files
+*.log
+*.tmp
+*.temp
+*.bak
+
+# Model artifacts (uncomment if saving models to disk)
+# *.pkl
+# *.joblib
+# *.json
+# *.ubj
+
+# Environment variables
+.env
+.env.local
+
+# Coverage & testing
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
